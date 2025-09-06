@@ -1,0 +1,351 @@
+image_id,source_dataset,target_dataset,pretrained_model,fine_tune_layers
+img_0000,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0001,TCIA,OralCancer-PET,DenseNet121,9
+img_0002,Institute B,OralCancer-PET,ViT-Base,6
+img_0003,Institute B,OralCancer-PET,ViT-Base,8
+img_0004,Institute B,OralCancer-PET,ViT-Base,7
+img_0005,Institute B,OralCancer-PET,ResNet50,3
+img_0006,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0007,TCIA,OralCancer-PET,ResNet50,5
+img_0008,TCIA,OralCancer-PET,ViT-Base,2
+img_0009,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0010,TCIA,OralCancer-PET,DenseNet121,8
+img_0011,Institute B,OralCancer-PET,DenseNet121,7
+img_0012,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0013,TCIA,OralCancer-PET,ViT-Base,6
+img_0014,TCIA,OralCancer-PET,ViT-Base,7
+img_0015,Institute B,OralCancer-PET,ViT-Base,5
+img_0016,Institute B,OralCancer-PET,DenseNet121,9
+img_0017,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0018,Institute B,OralCancer-PET,ViT-Base,2
+img_0019,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0020,Institute B,OralCancer-PET,DenseNet121,6
+img_0021,Private Hospital A,OralCancer-PET,DenseNet121,8
+img_0022,Institute B,OralCancer-PET,DenseNet121,8
+img_0023,TCIA,OralCancer-PET,ResNet50,8
+img_0024,TCIA,OralCancer-PET,DenseNet121,7
+img_0025,Institute B,OralCancer-PET,ViT-Base,8
+img_0026,TCIA,OralCancer-PET,ResNet50,4
+img_0027,TCIA,OralCancer-PET,DenseNet121,5
+img_0028,Institute B,OralCancer-PET,DenseNet121,2
+img_0029,Private Hospital A,OralCancer-PET,ViT-Base,2
+img_0030,TCIA,OralCancer-PET,DenseNet121,6
+img_0031,TCIA,OralCancer-PET,ViT-Base,6
+img_0032,Private Hospital A,OralCancer-PET,ViT-Base,9
+img_0033,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0034,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0035,Institute B,OralCancer-PET,ViT-Base,4
+img_0036,Institute B,OralCancer-PET,ResNet50,2
+img_0037,Institute B,OralCancer-PET,DenseNet121,6
+img_0038,TCIA,OralCancer-PET,DenseNet121,3
+img_0039,TCIA,OralCancer-PET,DenseNet121,3
+img_0040,Institute B,OralCancer-PET,DenseNet121,3
+img_0041,Private Hospital A,OralCancer-PET,ViT-Base,2
+img_0042,TCIA,OralCancer-PET,DenseNet121,8
+img_0043,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0044,Institute B,OralCancer-PET,DenseNet121,9
+img_0045,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0046,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0047,Institute B,OralCancer-PET,ViT-Base,5
+img_0048,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0049,Institute B,OralCancer-PET,ViT-Base,4
+img_0050,Private Hospital A,OralCancer-PET,ResNet50,9
+img_0051,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0052,TCIA,OralCancer-PET,ViT-Base,7
+img_0053,Private Hospital A,OralCancer-PET,ResNet50,9
+img_0054,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0055,Institute B,OralCancer-PET,DenseNet121,5
+img_0056,TCIA,OralCancer-PET,DenseNet121,4
+img_0057,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0058,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0059,TCIA,OralCancer-PET,ResNet50,6
+img_0060,Institute B,OralCancer-PET,DenseNet121,3
+img_0061,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0062,Institute B,OralCancer-PET,ViT-Base,9
+img_0063,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0064,Institute B,OralCancer-PET,ViT-Base,8
+img_0065,TCIA,OralCancer-PET,ViT-Base,3
+img_0066,Institute B,OralCancer-PET,DenseNet121,3
+img_0067,TCIA,OralCancer-PET,DenseNet121,9
+img_0068,TCIA,OralCancer-PET,ViT-Base,6
+img_0069,Institute B,OralCancer-PET,DenseNet121,3
+img_0070,Institute B,OralCancer-PET,DenseNet121,7
+img_0071,Institute B,OralCancer-PET,DenseNet121,5
+img_0072,Institute B,OralCancer-PET,ResNet50,2
+img_0073,TCIA,OralCancer-PET,ResNet50,8
+img_0074,TCIA,OralCancer-PET,DenseNet121,2
+img_0075,Institute B,OralCancer-PET,DenseNet121,5
+img_0076,Institute B,OralCancer-PET,ResNet50,8
+img_0077,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0078,TCIA,OralCancer-PET,ResNet50,9
+img_0079,Institute B,OralCancer-PET,ViT-Base,8
+img_0080,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0081,Institute B,OralCancer-PET,ViT-Base,3
+img_0082,TCIA,OralCancer-PET,ResNet50,6
+img_0083,TCIA,OralCancer-PET,ViT-Base,4
+img_0084,TCIA,OralCancer-PET,DenseNet121,5
+img_0085,TCIA,OralCancer-PET,ResNet50,7
+img_0086,TCIA,OralCancer-PET,DenseNet121,8
+img_0087,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0088,TCIA,OralCancer-PET,DenseNet121,5
+img_0089,Institute B,OralCancer-PET,DenseNet121,5
+img_0090,Institute B,OralCancer-PET,DenseNet121,8
+img_0091,Institute B,OralCancer-PET,ViT-Base,7
+img_0092,Institute B,OralCancer-PET,ViT-Base,9
+img_0093,Institute B,OralCancer-PET,ViT-Base,5
+img_0094,TCIA,OralCancer-PET,ViT-Base,4
+img_0095,TCIA,OralCancer-PET,ResNet50,4
+img_0096,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0097,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0098,TCIA,OralCancer-PET,ResNet50,7
+img_0099,Institute B,OralCancer-PET,ViT-Base,6
+img_0100,Private Hospital A,OralCancer-PET,ViT-Base,9
+img_0101,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0102,Institute B,OralCancer-PET,DenseNet121,5
+img_0103,TCIA,OralCancer-PET,ResNet50,7
+img_0104,Institute B,OralCancer-PET,DenseNet121,5
+img_0105,Private Hospital A,OralCancer-PET,ResNet50,9
+img_0106,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0107,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0108,TCIA,OralCancer-PET,ResNet50,9
+img_0109,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0110,TCIA,OralCancer-PET,DenseNet121,9
+img_0111,TCIA,OralCancer-PET,ViT-Base,4
+img_0112,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0113,Institute B,OralCancer-PET,DenseNet121,4
+img_0114,TCIA,OralCancer-PET,ViT-Base,3
+img_0115,TCIA,OralCancer-PET,ViT-Base,7
+img_0116,Institute B,OralCancer-PET,ViT-Base,5
+img_0117,TCIA,OralCancer-PET,ViT-Base,4
+img_0118,TCIA,OralCancer-PET,DenseNet121,8
+img_0119,Institute B,OralCancer-PET,DenseNet121,9
+img_0120,Private Hospital A,OralCancer-PET,ResNet50,2
+img_0121,Institute B,OralCancer-PET,ResNet50,6
+img_0122,TCIA,OralCancer-PET,DenseNet121,9
+img_0123,Institute B,OralCancer-PET,ResNet50,6
+img_0124,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0125,Institute B,OralCancer-PET,ResNet50,4
+img_0126,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0127,TCIA,OralCancer-PET,ResNet50,7
+img_0128,Institute B,OralCancer-PET,ViT-Base,6
+img_0129,Private Hospital A,OralCancer-PET,ResNet50,7
+img_0130,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0131,Institute B,OralCancer-PET,DenseNet121,6
+img_0132,Private Hospital A,OralCancer-PET,ViT-Base,5
+img_0133,TCIA,OralCancer-PET,ViT-Base,9
+img_0134,Institute B,OralCancer-PET,DenseNet121,8
+img_0135,Private Hospital A,OralCancer-PET,ResNet50,7
+img_0136,TCIA,OralCancer-PET,ViT-Base,4
+img_0137,Institute B,OralCancer-PET,ViT-Base,6
+img_0138,TCIA,OralCancer-PET,DenseNet121,6
+img_0139,TCIA,OralCancer-PET,DenseNet121,3
+img_0140,Institute B,OralCancer-PET,DenseNet121,7
+img_0141,Institute B,OralCancer-PET,ViT-Base,8
+img_0142,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0143,Private Hospital A,OralCancer-PET,ViT-Base,8
+img_0144,Institute B,OralCancer-PET,ResNet50,7
+img_0145,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0146,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0147,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0148,Private Hospital A,OralCancer-PET,DenseNet121,7
+img_0149,Private Hospital A,OralCancer-PET,ViT-Base,5
+img_0150,TCIA,OralCancer-PET,ViT-Base,3
+img_0151,Institute B,OralCancer-PET,ResNet50,4
+img_0152,Institute B,OralCancer-PET,ViT-Base,3
+img_0153,TCIA,OralCancer-PET,ResNet50,4
+img_0154,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0155,Institute B,OralCancer-PET,ResNet50,4
+img_0156,Private Hospital A,OralCancer-PET,ResNet50,6
+img_0157,TCIA,OralCancer-PET,ResNet50,6
+img_0158,Institute B,OralCancer-PET,DenseNet121,5
+img_0159,TCIA,OralCancer-PET,ResNet50,3
+img_0160,TCIA,OralCancer-PET,DenseNet121,3
+img_0161,TCIA,OralCancer-PET,ResNet50,9
+img_0162,Institute B,OralCancer-PET,ResNet50,2
+img_0163,Private Hospital A,OralCancer-PET,ViT-Base,2
+img_0164,TCIA,OralCancer-PET,ViT-Base,9
+img_0165,Private Hospital A,OralCancer-PET,DenseNet121,8
+img_0166,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0167,TCIA,OralCancer-PET,ResNet50,7
+img_0168,Private Hospital A,OralCancer-PET,DenseNet121,6
+img_0169,Institute B,OralCancer-PET,ViT-Base,8
+img_0170,TCIA,OralCancer-PET,ResNet50,4
+img_0171,Institute B,OralCancer-PET,ViT-Base,9
+img_0172,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0173,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0174,Private Hospital A,OralCancer-PET,ResNet50,4
+img_0175,Private Hospital A,OralCancer-PET,DenseNet121,7
+img_0176,Private Hospital A,OralCancer-PET,ResNet50,8
+img_0177,Institute B,OralCancer-PET,DenseNet121,3
+img_0178,Institute B,OralCancer-PET,ViT-Base,3
+img_0179,Institute B,OralCancer-PET,DenseNet121,9
+img_0180,Institute B,OralCancer-PET,ViT-Base,4
+img_0181,Institute B,OralCancer-PET,ViT-Base,7
+img_0182,Institute B,OralCancer-PET,DenseNet121,4
+img_0183,Private Hospital A,OralCancer-PET,ViT-Base,3
+img_0184,Private Hospital A,OralCancer-PET,ViT-Base,3
+img_0185,Institute B,OralCancer-PET,ViT-Base,5
+img_0186,TCIA,OralCancer-PET,DenseNet121,5
+img_0187,Institute B,OralCancer-PET,ResNet50,7
+img_0188,Institute B,OralCancer-PET,ViT-Base,4
+img_0189,TCIA,OralCancer-PET,ResNet50,7
+img_0190,Institute B,OralCancer-PET,ViT-Base,9
+img_0191,TCIA,OralCancer-PET,ViT-Base,3
+img_0192,TCIA,OralCancer-PET,ResNet50,8
+img_0193,Institute B,OralCancer-PET,DenseNet121,8
+img_0194,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0195,TCIA,OralCancer-PET,DenseNet121,7
+img_0196,TCIA,OralCancer-PET,ViT-Base,2
+img_0197,TCIA,OralCancer-PET,DenseNet121,9
+img_0198,TCIA,OralCancer-PET,DenseNet121,5
+img_0199,TCIA,OralCancer-PET,ViT-Base,9
+img_0200,TCIA,OralCancer-PET,ViT-Base,3
+img_0201,Institute B,OralCancer-PET,ViT-Base,7
+img_0202,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0203,Private Hospital A,OralCancer-PET,ResNet50,6
+img_0204,TCIA,OralCancer-PET,ViT-Base,7
+img_0205,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0206,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0207,TCIA,OralCancer-PET,ResNet50,2
+img_0208,Institute B,OralCancer-PET,ViT-Base,4
+img_0209,TCIA,OralCancer-PET,DenseNet121,6
+img_0210,Private Hospital A,OralCancer-PET,DenseNet121,7
+img_0211,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0212,Institute B,OralCancer-PET,DenseNet121,2
+img_0213,Institute B,OralCancer-PET,DenseNet121,5
+img_0214,TCIA,OralCancer-PET,DenseNet121,2
+img_0215,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0216,Institute B,OralCancer-PET,DenseNet121,8
+img_0217,Institute B,OralCancer-PET,ResNet50,9
+img_0218,TCIA,OralCancer-PET,ViT-Base,6
+img_0219,Institute B,OralCancer-PET,ViT-Base,2
+img_0220,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0221,Private Hospital A,OralCancer-PET,ResNet50,8
+img_0222,Institute B,OralCancer-PET,DenseNet121,5
+img_0223,Private Hospital A,OralCancer-PET,ResNet50,4
+img_0224,TCIA,OralCancer-PET,ViT-Base,8
+img_0225,Institute B,OralCancer-PET,ResNet50,9
+img_0226,Institute B,OralCancer-PET,DenseNet121,7
+img_0227,Institute B,OralCancer-PET,DenseNet121,4
+img_0228,TCIA,OralCancer-PET,ResNet50,7
+img_0229,Institute B,OralCancer-PET,ViT-Base,9
+img_0230,TCIA,OralCancer-PET,ViT-Base,9
+img_0231,Private Hospital A,OralCancer-PET,ResNet50,4
+img_0232,Private Hospital A,OralCancer-PET,ViT-Base,8
+img_0233,Institute B,OralCancer-PET,DenseNet121,5
+img_0234,TCIA,OralCancer-PET,ResNet50,6
+img_0235,TCIA,OralCancer-PET,DenseNet121,7
+img_0236,Private Hospital A,OralCancer-PET,ResNet50,9
+img_0237,Private Hospital A,OralCancer-PET,ViT-Base,5
+img_0238,Institute B,OralCancer-PET,ResNet50,5
+img_0239,TCIA,OralCancer-PET,ResNet50,7
+img_0240,Private Hospital A,OralCancer-PET,DenseNet121,7
+img_0241,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0242,Private Hospital A,OralCancer-PET,ViT-Base,2
+img_0243,TCIA,OralCancer-PET,ViT-Base,6
+img_0244,Institute B,OralCancer-PET,ViT-Base,5
+img_0245,TCIA,OralCancer-PET,ResNet50,7
+img_0246,Private Hospital A,OralCancer-PET,ResNet50,2
+img_0247,Institute B,OralCancer-PET,ResNet50,5
+img_0248,TCIA,OralCancer-PET,DenseNet121,2
+img_0249,Institute B,OralCancer-PET,ViT-Base,7
+img_0250,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0251,Private Hospital A,OralCancer-PET,DenseNet121,2
+img_0252,TCIA,OralCancer-PET,ResNet50,8
+img_0253,Private Hospital A,OralCancer-PET,ResNet50,8
+img_0254,TCIA,OralCancer-PET,ResNet50,3
+img_0255,Institute B,OralCancer-PET,ViT-Base,3
+img_0256,TCIA,OralCancer-PET,ViT-Base,7
+img_0257,TCIA,OralCancer-PET,DenseNet121,8
+img_0258,TCIA,OralCancer-PET,DenseNet121,5
+img_0259,TCIA,OralCancer-PET,DenseNet121,5
+img_0260,TCIA,OralCancer-PET,DenseNet121,6
+img_0261,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0262,Institute B,OralCancer-PET,ResNet50,3
+img_0263,Private Hospital A,OralCancer-PET,ViT-Base,3
+img_0264,TCIA,OralCancer-PET,ResNet50,7
+img_0265,Private Hospital A,OralCancer-PET,ResNet50,8
+img_0266,TCIA,OralCancer-PET,DenseNet121,5
+img_0267,TCIA,OralCancer-PET,DenseNet121,2
+img_0268,Private Hospital A,OralCancer-PET,DenseNet121,3
+img_0269,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0270,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0271,Private Hospital A,OralCancer-PET,ResNet50,7
+img_0272,TCIA,OralCancer-PET,ViT-Base,6
+img_0273,TCIA,OralCancer-PET,ViT-Base,9
+img_0274,TCIA,OralCancer-PET,DenseNet121,9
+img_0275,TCIA,OralCancer-PET,ResNet50,2
+img_0276,TCIA,OralCancer-PET,ViT-Base,4
+img_0277,TCIA,OralCancer-PET,DenseNet121,3
+img_0278,Institute B,OralCancer-PET,DenseNet121,9
+img_0279,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0280,Institute B,OralCancer-PET,DenseNet121,3
+img_0281,TCIA,OralCancer-PET,ViT-Base,5
+img_0282,TCIA,OralCancer-PET,DenseNet121,9
+img_0283,Institute B,OralCancer-PET,DenseNet121,6
+img_0284,Private Hospital A,OralCancer-PET,ViT-Base,8
+img_0285,Private Hospital A,OralCancer-PET,DenseNet121,6
+img_0286,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0287,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0288,TCIA,OralCancer-PET,ResNet50,6
+img_0289,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0290,Private Hospital A,OralCancer-PET,DenseNet121,4
+img_0291,Private Hospital A,OralCancer-PET,ViT-Base,8
+img_0292,Private Hospital A,OralCancer-PET,ViT-Base,7
+img_0293,TCIA,OralCancer-PET,ResNet50,4
+img_0294,TCIA,OralCancer-PET,ViT-Base,7
+img_0295,Institute B,OralCancer-PET,ViT-Base,9
+img_0296,Private Hospital A,OralCancer-PET,ResNet50,5
+img_0297,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0298,Private Hospital A,OralCancer-PET,ViT-Base,5
+img_0299,Institute B,OralCancer-PET,DenseNet121,3
+img_0300,TCIA,OralCancer-PET,ResNet50,9
+img_0301,TCIA,OralCancer-PET,ResNet50,8
+img_0302,Private Hospital A,OralCancer-PET,DenseNet121,9
+img_0303,TCIA,OralCancer-PET,DenseNet121,8
+img_0304,Institute B,OralCancer-PET,ViT-Base,6
+img_0305,Institute B,OralCancer-PET,ViT-Base,7
+img_0306,Private Hospital A,OralCancer-PET,ResNet50,3
+img_0307,Institute B,OralCancer-PET,DenseNet121,8
+img_0308,TCIA,OralCancer-PET,ResNet50,2
+img_0309,TCIA,OralCancer-PET,ViT-Base,3
+img_0310,Private Hospital A,OralCancer-PET,ResNet50,9
+img_0311,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0312,Institute B,OralCancer-PET,ResNet50,5
+img_0313,Private Hospital A,OralCancer-PET,DenseNet121,7
+img_0314,Private Hospital A,OralCancer-PET,ViT-Base,2
+img_0315,TCIA,OralCancer-PET,ResNet50,9
+img_0316,Institute B,OralCancer-PET,ViT-Base,8
+img_0317,TCIA,OralCancer-PET,ViT-Base,6
+img_0318,TCIA,OralCancer-PET,DenseNet121,5
+img_0319,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0320,Institute B,OralCancer-PET,ViT-Base,9
+img_0321,Private Hospital A,OralCancer-PET,ResNet50,8
+img_0322,TCIA,OralCancer-PET,ViT-Base,4
+img_0323,Institute B,OralCancer-PET,ViT-Base,8
+img_0324,Institute B,OralCancer-PET,DenseNet121,6
+img_0325,TCIA,OralCancer-PET,ViT-Base,7
+img_0326,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0327,TCIA,OralCancer-PET,ViT-Base,9
+img_0328,Institute B,OralCancer-PET,ViT-Base,7
+img_0329,Institute B,OralCancer-PET,ResNet50,7
+img_0330,Institute B,OralCancer-PET,DenseNet121,7
+img_0331,Institute B,OralCancer-PET,DenseNet121,3
+img_0332,Private Hospital A,OralCancer-PET,DenseNet121,8
+img_0333,TCIA,OralCancer-PET,ResNet50,7
+img_0334,Private Hospital A,OralCancer-PET,DenseNet121,8
+img_0335,Private Hospital A,OralCancer-PET,DenseNet121,5
+img_0336,TCIA,OralCancer-PET,DenseNet121,3
+img_0337,Institute B,OralCancer-PET,ViT-Base,7
+img_0338,Institute B,OralCancer-PET,ViT-Base,2
+img_0339,Private Hospital A,OralCancer-PET,ResNet50,6
+img_0340,TCIA,OralCancer-PET,DenseNet121,6
+img_0341,Private Hospital A,OralCancer-PET,DenseNet121,6
+img_0342,Institute B,OralCancer-PET,DenseNet121,3
+img_0343,Institute B,OralCancer-PET,ResNet50,7
+img_0344,Private Hospital A,OralCancer-PET,ViT-Base,8
+img_0345,Private Hospital A,OralCancer-PET,ViT-Base,4
+img_0346,TCIA,OralCancer-PET,DenseNet121,7
+img_0347,TCIA,OralCancer-PET,DenseNet121,6
+img_0348,Private Hospital A,OralCancer-PET,ViT-Base,6
+img_0349,Institute B,OralCancer-PET,ResNet50,8
